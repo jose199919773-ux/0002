@@ -2659,5 +2659,8 @@
   "gtavi.loot_action": "SAQUEAR",
   "gtavi.loot_ammo": "MUNIÇÃO",
   "gtavi.loot_health": "VIDA",
-  "gtavi.loot_armor": "COLETE"
+  "gtavi.loot_armor": "COLETE",
+  "video.open_player": "Voltar ao vídeo",
+  "video.background_playing": "Em segundo plano",
+  "video.tv_playing": "Na sua TV"
 }

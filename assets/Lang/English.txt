@@ -2659,5 +2659,8 @@
   "gtavi.loot_action": "LOOT",
   "gtavi.loot_ammo": "AMMO",
   "gtavi.loot_health": "HEALTH",
-  "gtavi.loot_armor": "ARMOR"
+  "gtavi.loot_armor": "ARMOR",
+  "video.open_player": "Return to video",
+  "video.background_playing": "Playing in background",
+  "video.tv_playing": "On your TV"
 }

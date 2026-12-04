@@ -2697,5 +2697,8 @@
   "gtavi.loot_action": "SAQUEAR",
   "gtavi.loot_ammo": "BALAS",
   "gtavi.loot_health": "VIDA",
-  "gtavi.loot_armor": "CHALECO"
+  "gtavi.loot_armor": "CHALECO",
+  "video.open_player": "Volver al video",
+  "video.background_playing": "En segundo plano",
+  "video.tv_playing": "En tu TV"
 }
