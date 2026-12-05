@@ -1,0 +1,88 @@
+{
+  "version": 4,
+  "maps": [
+    {
+      "id": "gta_sa_default_map",
+      "name": "GTA SA Default Map",
+      "version": 1,
+      "author": "Rockstar Games",
+      "description": {
+        "es": "Mapa original de GTA San Andreas",
+        "en": "Original GTA San Andreas map",
+        "pt": "Mapa padrão do GTA San Andreas"
+      },
+      "preview": "maps/gta_sa_default_map/preview.jpg",
+      "folder": "maps/gta_sa_default_map",
+      "manifest": "maps/gta_sa_default_map/manifest.json"
+    },
+    {
+      "id": "google_maps",
+      "name": "Google Maps",
+      "version": 1,
+      "author": "Mixmods",
+      "description": {
+        "es": "Mapa estilo Google Maps para el radar",
+        "en": "Google Maps style radar map",
+        "pt": "Mapa estilo Google Maps para o radar"
+      },
+      "preview": "maps/google_maps/preview.jpg",
+      "folder": "maps/google_maps",
+      "manifest": "maps/google_maps/manifest.json"
+    },
+    {
+      "id": "gtav_new-gen",
+      "name": "GTA V Next-Gen",
+      "version": 1,
+      "author": "Mixmods",
+      "description": {
+        "es": "Mapa estilo GTA V Next-Gen para el radar",
+        "en": "GTA V Next-Gen style radar map",
+        "pt": "Mapa estilo GTA V Next-Gen para o radar"
+      },
+      "preview": "maps/gtav_new-gen/preview.jpg",
+      "folder": "maps/gtav_new-gen",
+      "manifest": "maps/gtav_new-gen/manifest.json"
+    },
+    {
+      "id": "watch_dogs_2",
+      "name": "Watch Dogs 2",
+      "version": 1,
+      "author": "Mixmods",
+      "description": {
+        "es": "Mapa estilo Watch Dogs 2 para el radar",
+        "en": "Watch Dogs 2 style radar map",
+        "pt": "Mapa estilo Watch Dogs 2 para o radar"
+      },
+      "preview": "maps/watch_dogs_2/preview.jpg",
+      "folder": "maps/watch_dogs_2",
+      "manifest": "maps/watch_dogs_2/manifest.json"
+    },
+    {
+      "id": "gta-vi-style",
+      "name": "GTA VI Style",
+      "version": 1,
+      "author": "José",
+      "preview": "maps/gta-vi-style-v1/preview.jpg",
+      "folder": "maps/gta-vi-style-v1",
+      "manifest": "maps/gta-vi-style-v1/manifest.json"
+    },
+    {
+      "id": "gta-vi-style-v2",
+      "name": "GTA VI Style v2",
+      "version": 2,
+      "author": "José",
+      "preview": "maps/gta-vi-style-v2/preview.jpg",
+      "folder": "maps/gta-vi-style-v2",
+      "manifest": "maps/gta-vi-style-v2/manifest.json"
+    },
+    {
+      "id": "gta-sa-remake",
+      "name": "GTA SA Remake",
+      "version": 1,
+      "author": "Efeh",
+      "preview": "maps/gta-sa-remake/preview.jpg",
+      "folder": "maps/gta-sa-remake",
+      "manifest": "maps/gta-sa-remake/manifest.json"
+    }
+  ]
+}
